@@ -1,5 +1,6 @@
 # TODO
 
+* [ ] Make the following + followers pages
 * [ ] Message quand il n'y a pas de data
 * [ ] You must have an admin panel with at least CRUD of user table
 * [ ] Dockerfile
