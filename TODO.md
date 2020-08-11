@@ -1,5 +1,6 @@
 # TODO
 
+* [ ] Use `tailwind` instead of `bootstrap`
 * [ ] Rename `nickname` to `username` everywhere
 * [ ] Handle validation +  error messages + confirmation on all views
 * [ ] You must have an admin panel with at least CRUD of user table
