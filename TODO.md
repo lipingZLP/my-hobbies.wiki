@@ -1,7 +1,7 @@
 # TODO
 
 * [ ] Make the following + followers pages
-* [ ] Message quand il n'y a pas de data
+* [ ] Message when there's no data (eg. no comments)
 * [ ] You must have an admin panel with at least CRUD of user table
 * [ ] Dockerfile
 * [ ] Unfollow a user
