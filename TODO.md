@@ -1,5 +1,6 @@
 # TODO
 
+* [ ] Rename `nickname` to `username` everywhere
 * [ ] Handle validation +  error messages + confirmation on all views
 * [ ] You must have an admin panel with at least CRUD of user table
 * [ ] Host project to the cloud so it can be accessible to anyone
