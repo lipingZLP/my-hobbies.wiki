@@ -1,5 +1,6 @@
 # TODO
 
+* [ ] Unfollow a user
 * [ ] Modify API + Site to know whether `user A` follows `user B`
 * [ ] Use `tailwind` instead of `bootstrap`
 * [ ] Rename `nickname` to `username` everywhere
