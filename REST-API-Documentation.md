@@ -242,35 +242,3 @@ Return the latest 30th posts of a given category
         }
     ]
 ```
-
-
-
-
-
-# Currently useless
-
-## GET `/users` RETURN AN ARRAY CONTAINS ALL THE USERS
-
-```json
-{
-    "users": [
-        "id": Number,
-        "name": String,
-        "nickname": String,
-        "email": String,
-        "avatar": String,
-    ]
-}
-```
-
-
-## GET `/users/me`
-
-```json
-{
-    "name":
-    "nickname":
-    "email":
-    "avatar":
-}
-```
