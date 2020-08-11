@@ -1,5 +1,6 @@
 # TODO
 
+* [ ] Add photos + avatar
 * [ ] Make the following + followers pages
 * [ ] Message when there's no data (eg. no comments)
 * [ ] You must have an admin panel with at least CRUD of user table
