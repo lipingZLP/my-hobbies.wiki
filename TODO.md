@@ -10,7 +10,7 @@
 * [ ] Host project to the cloud so it can be accessible to anyone
 * [ ] Use `tailwind` instead of `bootstrap`
 * [ ] Rename `nickname` to `username` everywhere
-* [ ] Handle validation +  error messages + confirmation on all views
+* [ ] Handle validation +  error messages + confirmation on all views (eg. comments should not exceed 250 words)
 * [ ] Use Laravel Sanctum and actual `api.php` routes instead of `web.php`
 
 
