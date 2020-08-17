@@ -1,13 +1,16 @@
 # TODO
 
-* [ ] Add photos + avatar
+* [ ] Google Analytics
+* [ ] Change design
+* [ ] Add avatar on user page
+* [ ] Add photos on posts
+* [ ] Pagination
 * [ ] Message when there's no data (eg. no comments)
 * [ ] Unfollow a user
 * [ ] Modify API + Site to know whether `user A` follows `user B`
-* [ ] Use `tailwind` instead of `bootstrap`
+
+* [ ] Ensure confirmation + error messages + confirmation is on all views (eg. comments should not exceed 250 words)
 * [ ] Rename `nickname` to `username` everywhere
-* [ ] Handle validation +  error messages + confirmation on all views (eg. comments should not exceed 250 words)
-* [ ] Use Laravel Sanctum and actual `api.php` routes instead of `web.php`
 
 
 ## Done
