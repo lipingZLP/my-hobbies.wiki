@@ -1,6 +1,5 @@
 # TODO
 
-* [ ] Google Analytics
 * [ ] Change design
 * [ ] Add avatar on user page
 * [ ] Add photos on posts
@@ -19,3 +18,4 @@
 * [x] Make the following + followers pages
 * [x] Host project to the cloud so it can be accessible to anyone
 * [x] You must have an admin panel with at least CRUD of user table
+* [x] Google Analytics
