@@ -8,7 +8,6 @@
 * [ ] Message when there's no data (eg. no comments)
 * [ ] Unfollow a user
 * [ ] Modify API + Site to know whether `user A` follows `user B`
-
 * [ ] Ensure confirmation + error messages + confirmation is on all views (eg. comments should not exceed 250 words)
 * [ ] Rename `nickname` to `username` everywhere
 
